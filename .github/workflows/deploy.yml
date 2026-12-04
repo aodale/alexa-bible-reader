@@ -27,6 +27,12 @@ jobs:
           node-version: '24'
           cache: 'npm'
 
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run tests
+        run: npm test -- --no-coverage
+
       - name: Install ASK CLI
         run: npm install -g ask-cli
 
