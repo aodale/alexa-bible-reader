@@ -1,7 +1,7 @@
 {
   "interactionModel": {
     "languageModel": {
-      "invocationName": "versi",
+      "invocationName": "versi tee",
       "intents": [
         {
           "name": "ReadStoryIntent",
