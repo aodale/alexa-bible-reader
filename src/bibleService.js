@@ -594,7 +594,7 @@ class BibleService {
       const reference = bookCode + '.' + chapter;
 
       const response = await axios.get(
-        this.baseUrl + '/bibles/' + bibleId + '/passages/' + reference,
+        this.baseUrl + '/bibles/' + bibleId + '/chapters/' + reference,
         {
           timeout: 8000,
           headers: { 'api-key': this.apiKey },
