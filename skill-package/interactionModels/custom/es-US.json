@@ -1,7 +1,7 @@
 {
   "interactionModel": {
     "languageModel": {
-      "invocationName": "lector de biblia",
+      "invocationName": "versi",
       "intents": [
         {
           "name": "ReadStoryIntent",
