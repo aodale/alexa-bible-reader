@@ -3,19 +3,41 @@
     "publishingInformation": {
       "locales": {
         "en-US": {
-          "summary": "Read Bible verses, passages, and chapters in your preferred translation",
+          "name": "Versi Tee",
+          "summary": "Read Bible verses, passages, chapters, and stories in your preferred translation.",
+          "description": "Versi Tee lets you listen to any Bible verse, passage, chapter, or famous story in six translations: KJV, NIV, NLT, NASB, NKJV, and ASV. Ask for a specific reference or a classic story like David and Goliath, the Christmas Story, or the Prodigal Son. You can also set your preferred version at any time.",
           "examplePhrases": [
-            "Alexa, ask Bible Reader to read John 3:16",
-            "Alexa, ask Bible Reader to read Psalm 23 in NIV",
-            "Alexa, ask Bible Reader to read Romans chapter 8"
+            "Alexa, ask versi tee to read John 3 16",
+            "Alexa, ask versi tee to read Psalm 23",
+            "Alexa, ask versi tee to read the story of David and Goliath"
           ],
-          "keywords": ["bible", "scripture", "verse", "christian", "religion"],
-          "name": "Bible Reader",
-          "description": "Bible Reader allows you to listen to any Bible verse, passage, or chapter in multiple translations including KJV, NIV, ESV, and more. Simply ask for a specific verse or passage and choose your preferred version."
+          "keywords": ["bible", "scripture", "verse", "christian", "religion", "kjv", "niv"]
+        },
+        "es-US": {
+          "name": "Versi Tee",
+          "summary": "Lee versículos, pasajes y capítulos de la Biblia en tu traducción preferida.",
+          "description": "Versi Tee te permite escuchar cualquier versículo, pasaje, capítulo o historia bíblica famosa en seis traducciones: KJV, NIV, NLT, NASB, NKJV y ASV. Pide una referencia específica o una historia clásica como David y Goliat, el Nacimiento de Jesús o el Hijo Pródigo. También puedes cambiar tu versión preferida en cualquier momento.",
+          "examplePhrases": [
+            "Alexa, pídele a versi tee que lea Juan 3 16",
+            "Alexa, pídele a versi tee que lea el Salmo 23",
+            "Alexa, pídele a versi tee que lea la historia de David y Goliat"
+          ],
+          "keywords": ["biblia", "escritura", "versiculo", "cristiano", "religion", "kjv", "niv"]
+        },
+        "fr-FR": {
+          "name": "Versi Tee",
+          "summary": "Lisez des versets, passages et chapitres de la Bible dans votre traduction préférée.",
+          "description": "Versi Tee vous permet d'écouter n'importe quel verset, passage, chapitre ou histoire biblique célèbre dans six traductions: KJV, NIV, NLT, NASB, NKJV et ASV. Demandez une référence précise ou une histoire classique comme David et Goliath, la Naissance de Jésus ou le Fils Prodigue. Vous pouvez également changer votre version préférée à tout moment.",
+          "examplePhrases": [
+            "Alexa, demande à versi tee de lire Jean 3 16",
+            "Alexa, demande à versi tee de lire le Psaume 23",
+            "Alexa, demande à versi tee de lire l'histoire de David et Goliath"
+          ],
+          "keywords": ["bible", "ecriture", "verset", "chretien", "religion", "kjv", "niv"]
         }
       },
       "isAvailableWorldwide": true,
-      "testingInstructions": "Say 'Alexa, ask Bible Reader to read John 3:16' to test basic functionality.",
+      "testingInstructions": "Say 'Alexa, ask versi tee to read John 3 16' to test basic functionality.",
       "category": "EDUCATION_AND_REFERENCE",
       "distributionCountries": []
     },
