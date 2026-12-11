@@ -8,7 +8,7 @@ const LaunchRequestHandler = {
     return Alexa.getRequestType(handlerInput.requestEnvelope) === 'LaunchRequest';
   },
   handle(handlerInput) {
-    const speakOutput = 'Welcome to Bible Reader! I can read verses, passages, chapters, and famous stories in KJV, NIV, NLT, NASB, NKJV, and ASV. Try saying "read John chapter 3 verse 16", "read the story of David and Goliath", or say "help" for more options. What would you like to hear?';
+    const speakOutput = 'Welcome to Verse Talker! I can read verses, passages, chapters, and famous stories in KJV, NIV, NLT, NASB, NKJV, and ASV. Try saying "read John chapter 3 verse 16", "read the story of David and Goliath", or say "help" for more options. What would you like to hear?';
     
     return handlerInput.responseBuilder
       .speak(speakOutput)
