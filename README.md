@@ -35,17 +35,17 @@ An Alexa skill that reads Bible verses, passages, and chapters in multiple trans
 
 ## Usage Examples
 
-- "Alexa, ask Bible Reader to read John 3:16"
-- "Alexa, ask Bible Reader to read Psalm 23 in NIV"
-- "Alexa, ask Bible Reader to read Romans chapter 8"
-- "Alexa, ask Bible Reader to read Matthew 5:3 to 12"
-- "Alexa, ask Bible Reader to use ESV"
+- "Alexa, ask Verse Talker to read John 3:16"
+- "Alexa, ask Verse Talker to read Psalm 23 in NIV"
+- "Alexa, ask Verse Talker to read Romans chapter 8"
+- "Alexa, ask Verse Talker to read Matthew 5:3 to 12"
+- "Alexa, ask Verse Talker to use NLT"
 
 ## Supported Bible Versions
 
 - KJV (King James Version)
-- NIV (New International Version)  
-- ESV (English Standard Version)
+- NIV (New International Version)
 - NASB (New American Standard Bible)
 - NLT (New Living Translation)
 - NKJV (New King James Version)
+- ASV (American Standard Version)
