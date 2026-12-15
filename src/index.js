@@ -261,7 +261,7 @@ function getUserPreferredVersion(handlerInput) {
   return sessionAttributes.preferredVersion || 'KJV';
 }
 
-exports.handler = Alexa.SkillBuilders.custom()
+const skill = Alexa.SkillBuilders.custom()
   .addRequestHandlers(
     LaunchRequestHandler,
     ReadStoryIntentHandler,
@@ -274,4 +274,8 @@ exports.handler = Alexa.SkillBuilders.custom()
     SessionEndedRequestHandler
   )
   .addErrorHandlers(ErrorHandler)
-  .lambda();
+  .create();
+
+exports.handler = async (event, context) => {
+  return skill.invoke(event, context);
+};
