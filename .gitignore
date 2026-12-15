@@ -2,3 +2,5 @@
 node_modules/
 skill.zip
 .ask/
+dist/
+lambda.zip
