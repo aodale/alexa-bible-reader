@@ -78,7 +78,7 @@ class BibleService {
       'ASV': '06125adad2d5898a-01'
     };
 
-    this.defaultVersion = 'KJV';
+    this.defaultVersion = 'NLT';
 
     // Keys are normalized (lowercase, no apostrophes/punctuation).
     // Multiple keys can point to the same story for alias support.
