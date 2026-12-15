@@ -258,7 +258,7 @@ const ErrorHandler = {
 
 function getUserPreferredVersion(handlerInput) {
   const sessionAttributes = handlerInput.attributesManager.getSessionAttributes();
-  return sessionAttributes.preferredVersion || 'KJV';
+  return sessionAttributes.preferredVersion || 'NLT';
 }
 
 const skill = Alexa.SkillBuilders.custom()

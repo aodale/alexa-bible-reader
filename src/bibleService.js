@@ -636,8 +636,11 @@ class BibleService {
       .replace(/<[^>]*>/g, '')         // strip any residual HTML tags
       .replace(/\[\d+\]/g, '')          // remove verse numbers like [1], [12]
       .replace(/^\d+\s+/gm, '')         // remove leading verse numbers like "1 " at line start
+      .replace(/[¶§†‡•]/g, '')          // remove paragraph marks and other symbols
       .replace(/\n+/g, ' ')             // collapse newlines to spaces for natural speech
       .replace(/\s+/g, ' ')
+      .replace(/([.!?])\s+/g, '$1 <break time="400ms"/> ')  // add pause after sentences
+      .replace(/([,;:])\s+/g, '$1 <break time="200ms"/> ')  // shorter pause after commas
       .trim();
   }
 
