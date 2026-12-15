@@ -593,6 +593,8 @@ class BibleService {
       const bibleId = this.bibleVersions[version.toUpperCase()] || this.bibleVersions[this.defaultVersion];
       const reference = bookCode + '.' + chapter;
 
+      console.log('getChapter request:', { book, chapter, version, bookCode, bibleId, reference });
+
       const response = await axios.get(
         this.baseUrl + '/bibles/' + bibleId + '/chapters/' + reference,
         {
@@ -608,6 +610,8 @@ class BibleService {
         }
       );
 
+      console.log('getChapter response status:', response.status);
+
       if (response.data && response.data.data) {
         return {
           text: this.cleanText(response.data.data.content),
@@ -619,6 +623,10 @@ class BibleService {
       throw new Error('Chapter not found');
     } catch (error) {
       console.error('Error fetching chapter:', error.message);
+      if (error.response) {
+        console.error('API response status:', error.response.status);
+        console.error('API response data:', JSON.stringify(error.response.data));
+      }
       throw new Error('Unable to retrieve chapter. Please check the reference and try again.');
     }
   }
