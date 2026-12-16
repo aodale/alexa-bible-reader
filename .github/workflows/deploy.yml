@@ -69,6 +69,12 @@ jobs:
             --function-name bible-reader \
             --zip-file fileb://lambda.zip
 
+      - name: Configure Lambda environment
+        run: |
+          aws lambda update-function-configuration \
+            --function-name bible-reader \
+            --environment "Variables={BIBLE_API_KEY=${{ secrets.BIBLE_API_KEY }}}"
+
   deploy-skill:
     name: Deploy skill metadata to Alexa
     runs-on: ubuntu-latest
